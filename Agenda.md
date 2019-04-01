@@ -5,6 +5,7 @@
 Windows : https://eng-entrance.com/git-install  
 Mac : https://tracpath.com/bootcamp/git-install-to-mac.html
 
+
 ## 1. git を使ってREADME.md に自分の名前を追加しよう！
 実際に自分のローカル環境にリポジトリをpull（DL）して `README.md` を編集し、 commit -> push してみましょう。  
 いわゆる `黒い画面` を利用します。（Mac : ターミナル、Win : コマンドプロンプト）
@@ -13,7 +14,9 @@ Mac : https://tracpath.com/bootcamp/git-install-to-mac.html
 使用するコマンド
 $ cd Desktop
 $ git clone https://github.com/OZPA/html-css-study.git
-$ git checkout -b "readme_add_YOURNAME" origin/master
+$ cd html-css-study
+$ git checkout -b "readme_add_YOURNAME（自分の名前に変えてください）" origin/master
+$ git status
 
 ~~ edit ~~
 
