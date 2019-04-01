@@ -1,5 +1,7 @@
 ## 0. git を使えるようにしよう！
-バージョン管理システムgit（参考：https://backlog.com/ja/git-tutorial/intro/intro1_1.html）を利用して勉強を進めていきます。下記を参考に、PCでgitが使用できるようにしてみましょう。  
+バージョン管理システムgit（参考： https://backlog.com/ja/git-tutorial/intro/intro1_1.html ）を利用して勉強を進めていきます。  
+下記を参考に、PCでgitが使用できるようにしてみましょう。    
+
 Windows : https://eng-entrance.com/git-install  
 Mac : https://tracpath.com/bootcamp/git-install-to-mac.html
 
