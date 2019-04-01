@@ -1,0 +1,23 @@
+## 0. git を使えるようにしよう！
+バージョン管理システムgit（参考：https://backlog.com/ja/git-tutorial/intro/intro1_1.html）を利用して勉強を進めていきます。下記を参考に、PCでgitが使用できるようにしてみましょう。  
+Windows : https://eng-entrance.com/git-install  
+Mac : https://tracpath.com/bootcamp/git-install-to-mac.html
+
+## 1. git を使ってREADME.md に自分の名前を追加しよう！
+実際に自分のローカル環境にリポジトリをpull（DL）して `README.md` を編集し、 commit -> push してみましょう。  
+いわゆる `黒い画面` を利用します。（Mac : ターミナル、Win : コマンドプロンプト）
+
+```
+使用するコマンド
+$ cd Desktop
+$ git clone https://github.com/OZPA/html-css-study.git
+$ git checkout -b "readme_add_YOURNAME" origin/master
+
+~~ edit ~~
+
+$ git status
+$ git add README.md
+$ git status
+$ git commit -m "自分の名前を追加"
+$ git push origin readme_add_YOURNAME
+```
