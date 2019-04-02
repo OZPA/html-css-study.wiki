@@ -6,7 +6,8 @@ Windows : https://eng-entrance.com/git-install
 Mac : https://tracpath.com/bootcamp/git-install-to-mac.html
 
 ### 公開鍵の作成について
-git push（やpull）を行うために公開鍵というものを作成する必要があります。Helpページ（ https://github.com/OZPA/html-css-study/wiki/Help ）にやり方を書いてあるのでやってみてください :)
+git push（やpull）を行うために公開鍵というものを作成する必要があります。  
+Helpページ（ https://github.com/OZPA/html-css-study/wiki/Help ）にやり方を書いてあるのでやってみてください 😄 
 
 ---
 
