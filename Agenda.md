@@ -5,6 +5,10 @@
 Windows : https://eng-entrance.com/git-install  
 Mac : https://tracpath.com/bootcamp/git-install-to-mac.html
 
+### 公開鍵の作成について
+git push（やpull）を行うために公開鍵というものを作成する必要があります。Helpページ（ https://github.com/OZPA/html-css-study/wiki/Help ）にやり方を書いてあるのでやってみてください :)
+
+---
 
 ## 1. git を使ってREADME.md に自分の名前を追加しよう！
 実際に自分のローカル環境にリポジトリをpull（DL）して `README.md` を編集し、 commit -> push してみましょう。  
