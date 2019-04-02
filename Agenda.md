@@ -31,3 +31,17 @@ $ git status
 $ git commit -m "自分の名前を追加"
 $ git push origin readme_add_YOURNAME
 ```
+
+---
+
+## 2. cssを書いてみよう
+
+ファーストステップとして style.cssを編集してスタイルを実際にいじってみましょう。
+
+```
+ディレクトリ構成
+
+01 - index.html （htmlファイル）
+   └ style.css （cssファイル）
+```
+`index.html` に記載されている指示に従って `style.css` を編集しましょう。index.htmlをブラウザで開くとページが表示されるので、確認しつつ作業を完成させてみましょう。
