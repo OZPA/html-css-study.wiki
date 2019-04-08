@@ -1,11 +1,21 @@
-# 学習を進める上での参考資料まとめです
+# 学習を進める上での参考資料まとめです（随時追加していきます）
 
-## ターミナル / コマンドプロンプトの基礎
-ターミナル（Mac）:https://qiita.com/ryouzi/items/f9dee1540a04a0bfb9a3
-コマンドプロンプト（Win）:https://eng-entrance.com/cmd-usage
+## ターミナル（Mac） / コマンドプロンプト（Win）の基礎
+MacとWinのコマンド対比表
+https://qiita.com/nasubipenguin/items/710f80cc0dde92c071e9
 
-### よく使うコマンド
-$ cd hoge // ディレクトリの移動（change directoryの略）
+## Gitについて
+### 基礎
+サルでもわかるGit入門
+https://backlog.com/ja/git-tutorial/
 
-$ ls // 現在のディレクトリにあるファイルを表示（Mac）
-$ dir // 現在のディレクトリにあるファイルを表示（Win）
+### コマンドまとめ
+https://qiita.com/shimajiri/items/6112cf47dc57bff65cc9
+
+## CSS
+CSSの基礎
+https://webplatform.github.io/docs/guides/getting_started_with_css/ja
+
+### CSSセレクタ
+すごく分かりやすい！CSSのセレクタの使い方がまとめられたチートシート
+https://coliss.com/articles/build-websites/operation/css/css-selectors-cheatsheet.html
