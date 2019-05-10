@@ -34,7 +34,7 @@ $ git push origin readme_add_YOURNAME
 
 ---
 
-## 2. cssを書いてみよう
+## 2. cssを書いてみよう（Lesson 1,2）
 
 ファーストステップとして style.cssを編集してスタイルを実際にいじってみましょう。
 
@@ -45,3 +45,20 @@ $ git push origin readme_add_YOURNAME
    └ style.css （cssファイル）
 ```
 `index.html` に記載されている指示に従って `style.css` を編集しましょう。index.htmlをブラウザで開くとページが表示されるので、確認しつつ作業を完成させてみましょう。
+
+---
+
+## 3. htmlタグを正しく理解しよう（Lesson 3）
+
+よりよいWebページのためにはhtmlの正しい理解が必要です。03フォルダの `lesson03.html` を完成させましょう。古き良き時代のWebページが出来上がります。  
+指示はすべてlesson03.html内のコメントに記載しております。
+
+```
+ディレクトリ構成
+
+03 - lesson03.html （htmlファイル。lesson3ではこのファイルのみ修正します）
+   └ style.css （cssファイル）
+   └ img （画像が格納されたフォルダ）
+   └ lesson03_answer.html （答えがわからない時は覗いてみましょう）
+   └ goal.pdf （正しくhtmlがかければこのpdfのようになります）
+```
